@@ -4,12 +4,28 @@
   "description": "Place a WhatsApp voice call (or a missed call) from a zapo-js client",
   "type": "module",
   "main": "index.js",
-  "exports": "./index.js",
-  "files": ["index.js"],
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ],
   "scripts": {
     "test": "node --test"
   },
-  "keywords": ["whatsapp", "zapo", "zapo-js", "call", "missed-call", "bot"],
+  "keywords": [
+    "whatsapp",
+    "zapo",
+    "zapo-js",
+    "call",
+    "missed-call",
+    "bot"
+  ],
   "license": "MIT",
   "peerDependencies": {
     "zapo-js": ">=1.12.2"
