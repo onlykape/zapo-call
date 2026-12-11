@@ -1,5 +1,7 @@
 # zapo-call
 
+[![test](https://github.com/onlykape/zapo-call/actions/workflows/test.yml/badge.svg)](https://github.com/onlykape/zapo-call/actions/workflows/test.yml)
+
 Place a WhatsApp voice call from a [zapo-js](https://github.com/vinikjkkj/zapo) client. Let it ring and hang up to leave a missed call.
 
 zapo-js can receive and reject calls, but it has no API to start one. This package builds the call `<offer>` stanza itself and sends it through zapo's own Signal sessions.
@@ -18,7 +20,7 @@ The main use is alerts that must not be missed. A text message can sit unread, b
 npm install github:onlykape/zapo-call
 ```
 
-`zapo-js` is a peer dependency.
+`zapo-js` is a peer dependency. TypeScript declarations are included and typed against zapo-js `WaClient`.
 
 ## Usage
 
