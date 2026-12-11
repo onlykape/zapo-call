@@ -1,0 +1,20 @@
+{
+  "name": "zapo-call",
+  "version": "0.1.0",
+  "description": "Place a WhatsApp voice call (or a missed call) from a zapo-js client",
+  "type": "module",
+  "main": "index.js",
+  "exports": "./index.js",
+  "files": ["index.js"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["whatsapp", "zapo", "zapo-js", "call", "missed-call", "bot"],
+  "license": "MIT",
+  "peerDependencies": {
+    "zapo-js": ">=1.12.2"
+  },
+  "devDependencies": {
+    "zapo-js": "1.12.2"
+  }
+}
